@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include('./partial/header.ejs') %>
+    <div class="container">
+      <div class="card mx-5"> 
+         <div class="card-body p-5">
+            <h1 class="title"><center>Show Perticular Student Data</center></h1>
+            <hr/>
+            <div class="mx-5 px-5">
+                 <table  class="table mb-0 text-center">
+                    <tr>
+                        <th style="background: #eee8e8;">Items</th>
+                        <th>:</th>
+                        <th style="background: #eee8e8;">Details:</th>
+                    </tr>
+                    <tr>
+                        <td>First Name</td>
+                        <td>:</td>
+                        <td><%= stud.fname %></td>
+                    </tr>
+                    <tr>
+                        <td>Last Name</td>
+                        <td>:</td>
+                        <td><%= stud.lname %></td>
+                    </tr>
+                    <tr>
+                        <td>Email</td>
+                        <td>:</td>
+                        <td><%= stud.email %></td>
+                    </tr>
+                    <tr>
+                        <td>Phone no</td>
+                        <td>:</td>
+                        <td><%= stud.phone %></td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td>:</td>
+                        <td><%= stud.address %></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" class="p-3">
+                            <a href="/" class="btn btn-dark px-5"> View All</a>
+                            <a href="/Add-Students" class="btn btn-primary px-5"> Add New</a>
+                            <a href="/Update-Students/<%= stud._id %>" class="btn btn-success px-5"> Edit</a>
+                             <a href="/Delete-Students/<%= stud._id %>" class="btn btn-danger px-5"> Delete</a>
+                        </td>
+                    </tr>
+
+                 </table>
+            </div>
+         </div>
+      </div>
+    </div>
+</body>
+</html>

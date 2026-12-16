@@ -1,0 +1,33 @@
+project setup:
+- create folder right click open with vs code
+- open terminal write ( npm init -y )
+- install ( npm i express ejs nodemon mongoose )
+- package.json me add "dev": "nodemon index.js"
+-create index.js file add code and run as npm run dev
+------------------------------------------------------------------------
+
+Create EJS files:
+- in project create folder (views) inside this create pages .ejs -ex.home.ejs, about.ejs
+------------------------------------------------------------------------
+
+Model & Schema: (Backend Part)
+- create folder of (models)
+- inside this create pages .js (ex:- student-model.js)
+- write code of all schema 
+- then import in index.js
+const student = require("./models/students-model");
+------------------------------------------------------------------------
+
+Connecting to MongoDB
+- write code on index js 
+const mongoose = require("mongoose");
+mongoose.connect("mongodb://127.0.0.1:27017/CrudOperation")
+
+.then(()=>{
+    console.log("Connected to mongoDB");
+})
+.catch((error)=>{
+    console.log("Error connecting to mongoDB")
+})
+------------------------------------------------------------------------
+

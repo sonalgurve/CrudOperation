@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include('./partial/header.ejs') %>
+    <div class="container">
+      <div class="card mx-5"> 
+         <div class="card-body p-5">
+            <h1 class="title"><center>Update Students</center></h1>
+            <hr/>
+            <div class="mx-5 px-5">
+               <form action="/Update-Students/<%= stud._id %>" method="post">
+                <div class="row">
+                  <div class="col-lg-6">
+                        <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" class="form-control" name="fname" value="<%= stud.fname %>">
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                        <div class="form-group">
+                       <label>Last Name</label>
+                        <input type="text" class="form-control" name="lname" value="<%= stud.lname %>">
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                        <div class="form-group">
+                       <label>Email</label>
+                        <input type="email" class="form-control" name="email" value="<%= stud.email %>">
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                        <div class="form-group">
+                       <label>Phone No</label>
+                        <input type="text" class="form-control" name="phone" value="<%= stud.phone %>">
+                    </div>
+                  </div>
+                </div>
+                    <div class="form-group">
+                        <label>Address</label>
+                        <textarea class="form-control" name="address" rows="2" cols="50" value="<%= stud.address %>"></textarea>
+                    </div>
+                   
+                   <center> 
+                    <div style="display: flex;gap:20px;    width: max-content;">
+                        <button type="submit" class="btn btn-success px-5">Update Student</button>
+                       <a href="/" class="btn btn-danger px-5"> Cancel</a>
+                    </div>
+                   </center>
+                    </form>
+            </div>
+         </div>
+      </div>
+    </div>
+</body>
+</html>
